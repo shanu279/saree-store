@@ -1,0 +1,20 @@
+{
+  "id": "S003",
+  "name": "Cotton Kalamkari Saree – Earthy Brown",
+  "price": 899,
+  "originalPrice": 1099,
+  "discount": 18,
+  "type": "Cotton",
+  "fabric": "Pure Cotton",
+  "color": "Brown",
+  "border": "Contrast border",
+  "length": "6.5",
+  "occasion": ["Casual", "Office", "Pooja"],
+  "work": ["Kalamkari", "Block Print"],
+  "blouseIncluded": false,
+  "inStock": true,
+  "images": ["assets/images/products/placeholder.svg"],
+  "tags": ["casual", "everyday", "handcraft"],
+  "createdAt": "2026-03-01",
+  "updatedAt": "2026-03-01"
+}

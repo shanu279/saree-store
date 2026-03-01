@@ -1,0 +1,49 @@
+# =============================================================
+# GitHub Action: Build Product Index
+#
+# Triggers whenever a product JSON is added/changed via
+# Decap CMS (or any direct push to content/products/).
+# Reads all product files, builds:
+#   data/products-index.json  – full list used by the store
+#   data/search-index.json    – lightweight search data
+# Commits the result back to main with [skip ci] so it
+# does not trigger an infinite workflow loop.
+# =============================================================
+
+name: Build Product Index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "content/products/**"
+      - "scripts/build-index.js"
+      - ".github/workflows/build-index.yml"
+  workflow_dispatch:   # allow manual trigger from GitHub UI
+
+permissions:
+  contents: write      # needed to commit back the built index
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build product index
+        run: node scripts/build-index.js
+
+      - name: Commit updated index files
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: rebuild product index [skip ci]"
+          file_pattern: "data/products-index.json data/search-index.json"
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "github-actions[bot]@users.noreply.github.com"

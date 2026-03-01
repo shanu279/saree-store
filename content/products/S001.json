@@ -1,0 +1,20 @@
+{
+  "id": "S001",
+  "name": "Banarasi Silk Saree – Royal Maroon",
+  "price": 2499,
+  "originalPrice": 2999,
+  "discount": 17,
+  "type": "Banarasi",
+  "fabric": "Pure Silk",
+  "color": "Maroon",
+  "border": "Zari border",
+  "length": "6",
+  "occasion": ["Wedding", "Festive"],
+  "work": ["Zari", "Woven"],
+  "blouseIncluded": true,
+  "inStock": true,
+  "images": ["assets/images/products/placeholder.svg"],
+  "tags": ["traditional", "partywear", "gifting"],
+  "createdAt": "2026-03-01",
+  "updatedAt": "2026-03-01"
+}

@@ -1,0 +1,29 @@
+# =============================================================
+# Netlify configuration
+#
+# This site is connected to your GitHub repo so that:
+#   - Decap CMS (at /admin) uses Netlify Identity + Git Gateway
+#     to authenticate admin users and commit to the repo.
+#   - Your customers browse the GITHUB PAGES URL, not this one.
+#
+# Steps after deploying to Netlify:
+#   1. Go to Site settings → Identity → Enable Identity
+#   2. Under Identity → Services → Enable Git Gateway
+#   3. Invite yourself: Identity tab → Invite users
+#   4. Admin URL: https://yoursite.netlify.app/admin
+# =============================================================
+
+[build]
+  publish = "."
+
+# Route /admin to the CMS entry point
+[[redirects]]
+  from   = "/admin"
+  to     = "/admin/index.html"
+  status = 200
+
+# Prevent direct access to raw product JSON files from the web
+[[headers]]
+  for = "/content/products/*"
+  [headers.values]
+    Cache-Control = "no-store"

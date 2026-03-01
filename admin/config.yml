@@ -1,0 +1,202 @@
+# =============================================================
+# Decap CMS configuration
+# Backend: Netlify Identity + Git Gateway
+# Docs: https://decapcms.org/docs/configuration-options/
+# =============================================================
+
+backend:
+  name: git-gateway
+  branch: main
+
+# Uncomment the next line ONLY when testing locally with npx decap-server
+# local_backend: true
+
+media_folder:  "assets/images/products"
+public_folder: "assets/images/products"
+
+collections:
+  - name: "products"
+    label: "Products"
+    label_singular: "Product"
+    folder: "content/products"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    # File is named by the 'id' field (e.g. S001.json)
+    slug: "{{id}}"
+    identifier_field: "id"
+    summary: "{{name}} — ₹{{price}}  [{{type}}]  {{inStock}}"
+
+    fields:
+
+      # ── Identity ────────────────────────────────────────────
+      - label: "Product ID"
+        name: "id"
+        widget: "string"
+        hint: "Unique short code, e.g. S001. This becomes the filename."
+        pattern: ['^[A-Za-z0-9_-]+$', "Only letters, numbers, hyphens, underscores"]
+
+      - label: "Name"
+        name: "name"
+        widget: "string"
+        hint: "Full descriptive name shown on the store"
+
+      # ── Pricing ──────────────────────────────────────────────
+      - label: "Price (₹)"
+        name: "price"
+        widget: "number"
+        value_type: "int"
+        min: 0
+
+      - label: "Original / MRP Price (₹)"
+        name: "originalPrice"
+        widget: "number"
+        value_type: "int"
+        min: 0
+        required: false
+        hint: "Fill this if there is a discount. Leave blank otherwise."
+
+      - label: "Discount (%)"
+        name: "discount"
+        widget: "number"
+        value_type: "int"
+        min: 0
+        max: 100
+        required: false
+        hint: "Optional – can be auto-calculated from price vs MRP"
+
+      # ── Classification ───────────────────────────────────────
+      - label: "Type"
+        name: "type"
+        widget: "select"
+        options:
+          - "Banarasi"
+          - "Kanjivaram"
+          - "Chanderi"
+          - "Paithani"
+          - "Pochampally"
+          - "Tussar"
+          - "Cotton"
+          - "Silk"
+          - "Chiffon"
+          - "Georgette"
+          - "Linen"
+          - "Net"
+          - "Crepe"
+          - "Other"
+
+      - label: "Fabric"
+        name: "fabric"
+        widget: "string"
+        hint: "e.g. Pure Silk, Cotton-Silk Blend, Handloom Cotton"
+
+      - label: "Color"
+        name: "color"
+        widget: "string"
+        hint: "Primary color, e.g. Maroon, Peacock Blue, Bottle Green"
+
+      - label: "Border Style"
+        name: "border"
+        widget: "select"
+        required: false
+        options:
+          - "Contrast border"
+          - "Self border"
+          - "Zari border"
+          - "Embroidered border"
+          - "Plain border"
+          - "Broad border"
+          - "Thin border"
+          - "No border"
+
+      - label: "Length (meters)"
+        name: "length"
+        widget: "select"
+        required: false
+        options:
+          - "5"
+          - "5.5"
+          - "6"
+          - "6.5"
+          - "7"
+          - "8"
+          - "9"
+
+      # ── Usage ────────────────────────────────────────────────
+      - label: "Occasion"
+        name: "occasion"
+        widget: "select"
+        multiple: true
+        required: false
+        options:
+          - "Wedding"
+          - "Festive"
+          - "Party"
+          - "Casual"
+          - "Office"
+          - "Pooja"
+          - "Anniversary"
+          - "Graduation"
+
+      - label: "Work / Craft"
+        name: "work"
+        widget: "select"
+        multiple: true
+        required: false
+        options:
+          - "Zari"
+          - "Embroidery"
+          - "Printed"
+          - "Woven"
+          - "Block Print"
+          - "Kalamkari"
+          - "Bandhani"
+          - "Ikkat"
+          - "Sequin"
+          - "Plain"
+
+      # ── Product details ───────────────────────────────────────
+      - label: "Blouse Included"
+        name: "blouseIncluded"
+        widget: "boolean"
+        default: true
+
+      - label: "In Stock"
+        name: "inStock"
+        widget: "boolean"
+        default: true
+
+      # ── Images ───────────────────────────────────────────────
+      - label: "Images"
+        name: "images"
+        widget: "list"
+        min: 1
+        field:
+          label: "Image"
+          name: "image"
+          widget: "image"
+          hint: "Upload WebP or JPEG. Recommended: 600×800 px, under 200 KB."
+
+      # ── Metadata ─────────────────────────────────────────────
+      - label: "Tags"
+        name: "tags"
+        widget: "list"
+        required: false
+        hint: "Optional keywords, e.g. traditional, gifting, bridal"
+
+      - label: "Created At"
+        name: "createdAt"
+        widget: "datetime"
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        default: ""
+
+      - label: "Updated At"
+        name: "updatedAt"
+        widget: "datetime"
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        default: ""

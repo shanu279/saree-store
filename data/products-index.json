@@ -1,0 +1,164 @@
+[
+  {
+    "id": "S001",
+    "name": "Banarasi Silk Saree – Royal Maroon",
+    "price": 2499,
+    "originalPrice": 2999,
+    "discount": 17,
+    "type": "Banarasi",
+    "fabric": "Pure Silk",
+    "color": "Maroon",
+    "border": "Zari border",
+    "length": "6",
+    "occasion": [
+      "Wedding",
+      "Festive"
+    ],
+    "work": [
+      "Zari",
+      "Woven"
+    ],
+    "blouseIncluded": true,
+    "inStock": true,
+    "images": [
+      "assets/images/products/placeholder.svg"
+    ],
+    "tags": [
+      "traditional",
+      "partywear",
+      "gifting"
+    ],
+    "createdAt": "2026-03-01",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "S002",
+    "name": "Kanjivaram Silk Saree – Peacock Blue",
+    "price": 4999,
+    "originalPrice": 5999,
+    "discount": 17,
+    "type": "Kanjivaram",
+    "fabric": "Pure Silk",
+    "color": "Peacock Blue",
+    "border": "Broad border",
+    "length": "6",
+    "occasion": [
+      "Wedding",
+      "Anniversary"
+    ],
+    "work": [
+      "Zari",
+      "Woven"
+    ],
+    "blouseIncluded": true,
+    "inStock": true,
+    "images": [
+      "assets/images/products/placeholder.svg"
+    ],
+    "tags": [
+      "luxury",
+      "bridal",
+      "partywear"
+    ],
+    "createdAt": "2026-03-01",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "S003",
+    "name": "Cotton Kalamkari Saree – Earthy Brown",
+    "price": 899,
+    "originalPrice": 1099,
+    "discount": 18,
+    "type": "Cotton",
+    "fabric": "Pure Cotton",
+    "color": "Brown",
+    "border": "Contrast border",
+    "length": "6.5",
+    "occasion": [
+      "Casual",
+      "Office",
+      "Pooja"
+    ],
+    "work": [
+      "Kalamkari",
+      "Block Print"
+    ],
+    "blouseIncluded": false,
+    "inStock": true,
+    "images": [
+      "assets/images/products/placeholder.svg"
+    ],
+    "tags": [
+      "casual",
+      "everyday",
+      "handcraft"
+    ],
+    "createdAt": "2026-03-01",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "S004",
+    "name": "Chanderi Silk Cotton Saree – Pastel Pink",
+    "price": 1599,
+    "originalPrice": 1899,
+    "discount": 16,
+    "type": "Chanderi",
+    "fabric": "Silk Cotton",
+    "color": "Pink",
+    "border": "Self border",
+    "length": "6",
+    "occasion": [
+      "Festive",
+      "Party",
+      "Casual"
+    ],
+    "work": [
+      "Woven",
+      "Zari"
+    ],
+    "blouseIncluded": true,
+    "inStock": true,
+    "images": [
+      "assets/images/products/placeholder.svg"
+    ],
+    "tags": [
+      "lightweight",
+      "summerwear",
+      "elegant"
+    ],
+    "createdAt": "2026-03-01",
+    "updatedAt": "2026-03-01"
+  },
+  {
+    "id": "S005",
+    "name": "Georgette Printed Saree – Navy Blue",
+    "price": 1199,
+    "originalPrice": 1499,
+    "discount": 20,
+    "type": "Georgette",
+    "fabric": "Georgette",
+    "color": "Navy Blue",
+    "border": "Plain border",
+    "length": "5.5",
+    "occasion": [
+      "Office",
+      "Casual",
+      "Party"
+    ],
+    "work": [
+      "Printed"
+    ],
+    "blouseIncluded": true,
+    "inStock": false,
+    "images": [
+      "assets/images/products/placeholder.svg"
+    ],
+    "tags": [
+      "officewear",
+      "printed",
+      "everyday"
+    ],
+    "createdAt": "2026-03-01",
+    "updatedAt": "2026-03-01"
+  }
+]

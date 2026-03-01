@@ -1,0 +1,20 @@
+{
+  "id": "S004",
+  "name": "Chanderi Silk Cotton Saree – Pastel Pink",
+  "price": 1599,
+  "originalPrice": 1899,
+  "discount": 16,
+  "type": "Chanderi",
+  "fabric": "Silk Cotton",
+  "color": "Pink",
+  "border": "Self border",
+  "length": "6",
+  "occasion": ["Festive", "Party", "Casual"],
+  "work": ["Woven", "Zari"],
+  "blouseIncluded": true,
+  "inStock": true,
+  "images": ["assets/images/products/placeholder.svg"],
+  "tags": ["lightweight", "summerwear", "elegant"],
+  "createdAt": "2026-03-01",
+  "updatedAt": "2026-03-01"
+}

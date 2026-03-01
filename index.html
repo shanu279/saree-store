@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop beautiful sarees – Banarasi, Kanjivaram, Cotton, Silk and more." />
+  <title>Saree Store – Handpicked Sarees</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✦</span> Saree Store
+      </a>
+      <div class="search-wrap">
+        <span class="search-icon">&#128269;</span>
+        <input type="text" id="searchInput" placeholder="Search by name, type, color…" autocomplete="off" aria-label="Search products" />
+        <button class="search-clear" id="searchClear" hidden aria-label="Clear search">&#10005;</button>
+      </div>
+      <button class="btn-filter-toggle" id="filterToggle" aria-expanded="false" aria-controls="filterSidebar">
+        &#9779; Filters
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile filter overlay -->
+  <div class="filter-overlay" id="filterOverlay"></div>
+
+  <!-- ===== PAGE LAYOUT ===== -->
+  <div class="page-layout">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="filter-sidebar" id="filterSidebar" aria-label="Product filters">
+      <div class="filter-sidebar-header">
+        <h2>Filters</h2>
+        <div class="sidebar-header-actions">
+          <button class="btn-text" id="clearAll">Clear all</button>
+          <button class="sidebar-close" id="sidebarClose" aria-label="Close filters">&#10005;</button>
+        </div>
+      </div>
+
+      <div class="filter-sidebar-body">
+
+        <!-- In Stock -->
+        <div class="filter-section">
+          <label class="toggle-row">
+            <span>In Stock Only</span>
+            <input type="checkbox" id="inStockOnly" class="toggle-input" />
+            <span class="toggle-track"></span>
+          </label>
+        </div>
+
+        <!-- Price Range -->
+        <div class="filter-section">
+          <h3 class="filter-heading">Price (&#8377;)</h3>
+          <div class="price-inputs">
+            <input type="number" id="priceMin" placeholder="Min" min="0" class="price-input" aria-label="Minimum price" />
+            <span class="price-sep">&#8211;</span>
+            <input type="number" id="priceMax" placeholder="Max" min="0" class="price-input" aria-label="Maximum price" />
+          </div>
+          <input type="range" id="priceRange" class="price-slider" min="0" max="50000" step="100" value="50000" aria-label="Price range" />
+        </div>
+
+        <!-- Discount -->
+        <div class="filter-section">
+          <h3 class="filter-heading">Discount</h3>
+          <label class="checkbox-label"><input type="radio" name="discount" value="0" checked /> Any</label>
+          <label class="checkbox-label"><input type="radio" name="discount" value="10" /> 10% or more</label>
+          <label class="checkbox-label"><input type="radio" name="discount" value="20" /> 20% or more</label>
+          <label class="checkbox-label"><input type="radio" name="discount" value="30" /> 30% or more</label>
+        </div>
+
+        <!-- Dynamic filter sections built by JS -->
+        <div class="filter-section" id="filterType"></div>
+        <div class="filter-section" id="filterFabric"></div>
+        <div class="filter-section" id="filterColor"></div>
+        <div class="filter-section" id="filterBorder"></div>
+        <div class="filter-section" id="filterLength"></div>
+        <div class="filter-section" id="filterOccasion"></div>
+        <div class="filter-section" id="filterWork"></div>
+
+      </div>
+    </aside>
+
+    <!-- ===== MAIN ===== -->
+    <main class="main-content">
+
+      <!-- Active filter chips -->
+      <div class="active-filters" id="activeFilters" aria-live="polite"></div>
+
+      <!-- Toolbar -->
+      <div class="results-toolbar">
+        <span class="result-count" id="resultCount"></span>
+        <select id="sortSelect" class="sort-select" aria-label="Sort products">
+          <option value="newest">Newest First</option>
+          <option value="price-asc">Price: Low &#8594; High</option>
+          <option value="price-desc">Price: High &#8594; Low</option>
+          <option value="discount-desc">Highest Discount</option>
+          <option value="name-asc">Name: A &#8211; Z</option>
+        </select>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid" role="list">
+        <p class="loading-msg">Loading products&#8230;</p>
+      </div>
+
+      <!-- Pagination -->
+      <nav class="pagination" id="pagination" aria-label="Product pages"></nav>
+
+    </main>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>&#169; 2026 Saree Store &middot; All rights reserved</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

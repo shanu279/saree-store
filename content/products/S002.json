@@ -1,0 +1,20 @@
+{
+  "id": "S002",
+  "name": "Kanjivaram Silk Saree – Peacock Blue",
+  "price": 4999,
+  "originalPrice": 5999,
+  "discount": 17,
+  "type": "Kanjivaram",
+  "fabric": "Pure Silk",
+  "color": "Peacock Blue",
+  "border": "Broad border",
+  "length": "6",
+  "occasion": ["Wedding", "Anniversary"],
+  "work": ["Zari", "Woven"],
+  "blouseIncluded": true,
+  "inStock": true,
+  "images": ["assets/images/products/placeholder.svg"],
+  "tags": ["luxury", "bridal", "partywear"],
+  "createdAt": "2026-03-01",
+  "updatedAt": "2026-03-01"
+}

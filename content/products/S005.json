@@ -1,0 +1,20 @@
+{
+  "id": "S005",
+  "name": "Georgette Printed Saree – Navy Blue",
+  "price": 1199,
+  "originalPrice": 1499,
+  "discount": 20,
+  "type": "Georgette",
+  "fabric": "Georgette",
+  "color": "Navy Blue",
+  "border": "Plain border",
+  "length": "5.5",
+  "occasion": ["Office", "Casual", "Party"],
+  "work": ["Printed"],
+  "blouseIncluded": true,
+  "inStock": false,
+  "images": ["assets/images/products/placeholder.svg"],
+  "tags": ["officewear", "printed", "everyday"],
+  "createdAt": "2026-03-01",
+  "updatedAt": "2026-03-01"
+}
